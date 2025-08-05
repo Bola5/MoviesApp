@@ -2,13 +2,28 @@
 
 A modern iOS application built with SwiftUI, Combine, and Core Data that displays trending movies and their details. The app follows Clean Architecture principles and provides a seamless user experience with offline capabilities.
 
+## 🎬 Demo Recordings
+
+Watch the app in action with these feature demonstrations:
+
+- **🔍 Search Functionality**: [Watch Search Demo](https://files.fm/f/vfkggd29z2) - See how users can search for movies by title and overview
+- **🧭 Navigation**: [Watch Navigation Demo](https://files.fm/f/6djsywbztx) - Experience smooth navigation between movie list and details
+- **📄 Pagination**: [Watch Pagination Demo](https://files.fm/f/q2n5xxtjba) - Observe infinite scroll pagination in action
+- **🏷️ Genre Filtering**: [Watch Genre Selection Demo](https://files.fm/f/qhd4pa7jrq) - See how users can filter movies by genre tags
+- **📱 Offline Mode**: [Watch Offline Demo](https://files.fm/f/u7fht2ywu9) - Experience the app's offline capabilities with cached data
+
 ## 📱 Features
 
 - **Trending Movies List**: Display trending movies with infinite scroll pagination
+  - [📹 Pagination Demo](https://files.fm/f/q2n5xxtjba)
 - **Movie Details**: Comprehensive movie information including cast, budget, revenue, and more
+  - [📹 Navigation Demo](https://files.fm/f/6djsywbztx)
 - **Local Search**: Filter movies by title and overview
+  - [📹 Search Demo](https://files.fm/f/vfkggd29z2)
 - **Genre Filtering**: Filter movies by selected genre tags
+  - [📹 Genre Selection Demo](https://files.fm/f/qhd4pa7jrq)
 - **Offline Support**: Core Data caching for offline viewing
+  - [📹 Offline Mode Demo](https://files.fm/f/u7fht2ywu9)
 - **Modern UI**: Beautiful SwiftUI interface with smooth animations
 - **Real-time Data**: Live data from TMDB API with local caching
 
@@ -190,16 +205,25 @@ xcodebuild test -project MoviesApp.xcodeproj -scheme MoviesApp -destination 'pla
 - Infinite scroll implementation
 - Automatic loading of more movies
 - Efficient memory management
+- [📹 Watch Pagination Demo](https://files.fm/f/q2n5xxtjba)
 
 #### Search & Filtering
 - Real-time search functionality
 - Genre-based filtering
 - Local search implementation
+- [📹 Watch Search Demo](https://files.fm/f/vfkggd29z2)
+- [📹 Watch Genre Selection Demo](https://files.fm/f/qhd4pa7jrq)
 
 #### Caching
 - Automatic data caching
 - Offline-first approach
 - Data synchronization
+- [📹 Watch Offline Mode Demo](https://files.fm/f/u7fht2ywu9)
+
+#### Navigation
+- Smooth navigation between screens
+- Modern SwiftUI navigation patterns
+- [📹 Watch Navigation Demo](https://files.fm/f/6djsywbztx)
 
 ## 📊 API Endpoints
 
