@@ -85,7 +85,7 @@ MoviesApp/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone <https://github.com/Bola5/MoviesApp.git>
    cd MoviesApp
    ```
 
@@ -273,8 +273,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 **Paula Fayez**
 - Created: 04/08/2025
-- Email: [your-email@example.com]
-- GitHub: [your-github-username]
+- Email: bola.fayez@yahoo.com
+- GitHub: Bola5
 
 ## 🙏 Acknowledgments
 
